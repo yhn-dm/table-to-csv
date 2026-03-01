@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table to CSV</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Table to CSV</h1>
+
+  <div id="state" class="state" aria-live="polite"></div>
+
+  <div id="list-wrap" class="list-wrap hidden">
+    <label for="table-select">Table to export</label>
+    <select id="table-select"></select>
+  </div>
+
+  <div class="options">
+    <label class="checkbox-label">
+      <input type="checkbox" id="bom" checked>
+      BOM UTF-8 (Excel)
+    </label>
+  </div>
+
+  <div class="actions">
+    <button type="button" id="detect" class="btn btn-primary">Detect tables</button>
+    <button type="button" id="export" class="btn btn-secondary" disabled>Export to CSV</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

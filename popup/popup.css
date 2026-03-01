@@ -1,0 +1,121 @@
+body {
+  width: 360px;
+  min-height: 180px;
+  padding: 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+h1 {
+  margin: 0 0 12px 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.state {
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f0f4f8;
+  color: #444;
+  font-size: 13px;
+}
+
+.state.error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.hidden {
+  display: none;
+}
+
+.list-wrap {
+  margin-bottom: 12px;
+}
+
+.list-wrap label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+#table-select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+}
+
+.options {
+  margin-bottom: 14px;
+  padding: 10px 0;
+  border-top: 1px solid #eee;
+}
+
+.options label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.options select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkbox-label input {
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #d1d5db;
+}

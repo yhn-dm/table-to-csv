@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Table to CSV Exporter",
+  "description": "Export HTML tables from the page to CSV. Single purpose: detect tables and download CSV (delimiter and UTF-8 BOM configurable). No data sent to any server.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "Table to CSV"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  }
+}
